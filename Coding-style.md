@@ -3,6 +3,16 @@
 
 视图编写规范
 -----------
+
+通过模板显示数据 
+```php
+$data['title'] = '网页title，如果有主体会显示到页面主体部分'; 
+$data['main_content'] = '主体视图文件名';
+$data['sidebar'] = '侧边栏视图文件名';
+
+$this->load->view('includes/template', $data);
+```
+
  * html中插入php时 php使用短标签写法
     * 变量输出`<?=$var?>`
     * 控制语句使用PHP流程替代语法`if: elseif: else: endif;`
